@@ -1,0 +1,25 @@
+{
+  "name": "dsh-approval-timeout",
+  "version": "0.0.1",
+  "license": "MIT",
+  "description": "DSH plugin: auto-reject approval requests after a timeout (fail-closed) — no UI clicks, one decided per asked",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "approval",
+    "timeout"
+  ]
+}
