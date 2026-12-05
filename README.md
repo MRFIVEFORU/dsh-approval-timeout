@@ -1,5 +1,8 @@
 # dsh-approval-timeout
 
+> **这是一个 AGENT 方向的仓库** —— DSH（DeepSeek Harness）插件：审批没人答就自动拒（超时 fail-closed）。
+
+
 DSH 宿主插件：**审批没人答就自动拒**——给 `ApprovalService.decide()` 包一层超时，到点结算 `'rejected'`（fail-closed）。
 
 ## 它解决什么
