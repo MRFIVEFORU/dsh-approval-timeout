@@ -9,9 +9,13 @@
     ".": "./src/index.js",
     "./package.json": "./package.json"
   },
+  "scripts": {
+    "test": "node test.mjs"
+  },
   "files": [
     "src/index.js",
     "cordis.patch.yml",
+    "test.mjs",
     "README.md",
     "LICENSE"
   ],
